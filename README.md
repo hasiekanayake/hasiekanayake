@@ -131,22 +131,22 @@ console.log(`
 
 <div align="center">
   <h4>💻 Programming Languages</h4>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,go,rust&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java&theme=dark" />
   
   <h4>🎨 Frontend Development</h4>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,svelte,html,css,tailwind&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vue,angular,html,css,tailwind,bootstrap&theme=dark" />
   
   <h4>⚙️ Backend Development</h4>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,spring,laravel,flask&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,laravel,flask&theme=dark" />
   
   <h4>🗄️ Databases</h4>
-  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,redis,sqlite,supabase,firebase&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,sqlite,firebase&theme=dark" />
   
   <h4>☁️ Cloud & DevOps</h4>
   <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,jenkins,terraform&theme=dark" />
   
   <h4>🔧 Tools & IDEs</h4>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,webstorm,git,github,figma,postman,vercel&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman&theme=dark" />
 </div>
 
 
